@@ -1,0 +1,4 @@
+interface:
+  display_name: "Version Release Workflow"
+  short_description: "Versioning, changelog, release and tag workflow"
+  default_prompt: "Use $version-release-workflow to evaluate a change, update release notes, and prepare a version bump."
